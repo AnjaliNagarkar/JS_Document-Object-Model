@@ -1,0 +1,35 @@
+/* button{
+    color: rgb(255, 0, 0);
+}
+h1{
+    color: rgb(19, 18, 18);
+}
+h4{
+    color: rgb(187, 0, 255);
+} */
+body{
+
+    background-color: rgb(232, 196, 255);
+}
+/* h3{
+    color: rgb(226, 43, 214);
+} */
+ .box{
+    height: 300px;
+    margin-top: 50px;
+    border: 1px solid black;
+    width: 300px;
+    text-align: center;
+    background-color: blueviolet;
+  font-size: 20px;
+
+ }
+ .list {
+    background-color: rgb(241, 241, 246);
+
+
+ }
+ .newlist{
+    background-color: aqua;
+
+ }
